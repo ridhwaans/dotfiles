@@ -57,9 +57,12 @@ map <F5> :AirlineToggle<CR>
 
 let g:mapleader=' ' " \ by default
 
-" yanking to and pasting from system clipboard
-noremap <leader>y "+y
-noremap <leader>p "+p
+" system clipboard yank/paste
+nnoremap <leader>y "+y
+vnoremap <leader>y "+y
+
+nnoremap <leader>p "+p
+vnoremap <leader>p "+p
 
 " jump half-page up/down with cursor in middle-of-page
 nnoremap <C-d> <C-d>zz

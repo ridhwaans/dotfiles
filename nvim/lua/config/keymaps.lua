@@ -6,11 +6,8 @@ map("n", "<F2>", ToggleLineNumbers, silent)
 map("n", "<F3>", ToggleRelativeLineNumbers, silent)
 
 -- system clipboard
-map("n", "<leader>Y", '"+Y', opts)
-map("v", "<leader>y", '"+y', opts)
-
-map("n", "<leader>p", '"+p', opts)
-map("v", "<leader>p", '"+p', opts)
+map({ "n", "v" }, "<leader>y", '"+y', silent)
+map({ "n", "v" }, "<leader>p", '"+p', silent)
 
 -- jump half-page up/down with cursor in middle-of-page
 map("n", "<C-d>", "<C-d>zz", silent)
